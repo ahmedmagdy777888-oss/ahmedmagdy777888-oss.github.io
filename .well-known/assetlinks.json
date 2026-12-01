@@ -3,6 +3,9 @@
   "target": {
     "namespace": "android_app",
     "package_name": "com.waadduu.app",
-    "sha256_cert_fingerprints": ["AB:F5:3A:51:60:00:F4:FF:06:D7:23:0A:FE:70:E6:04:88:EF:C5:1E:C1:40:DB:4A:F3:38:D9:30:5C:49:62:53"]
+    "sha256_cert_fingerprints": [
+      "67:6B:C4:0D:85:BA:42:6D:EF:59:89:9C:4E:BC:B1:09:76:D1:2B:6F:03:94:80:79:92:EE:97:AB:9A:D0:EB:A7",
+      "AB:F5:3A:51:60:00:F4:FF:06:D7:23:0A:FE:70:E6:04:88:EF:C5:1E:C1:40:DB:4A:F3:38:D9:30:5C:49:62:53"
+    ]
   }
 }]
